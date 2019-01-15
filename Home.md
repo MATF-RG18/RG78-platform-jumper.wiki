@@ -8,8 +8,8 @@ Ubacena funkcija koja pravi igraca (zbog kolokvijuma u ovo vreme nije doradjeno 
 # Treci commit 04.01.2019.
 Figura(igrac) skace, sledece je praviti platforme i implementirati skok sa platforme na platformu
 
-#Cetvrti commit 07.01.2019.
+# Cetvrti commit 07.01.2019.
 Napravljene platforme, ostalo je ubaciti teksture i implementacija propadanja i kraja igre
 
-#Peti commit 15.01.2019.
+# Peti commit 15.01.2019.
 Ubacene teksture i kraj igre
